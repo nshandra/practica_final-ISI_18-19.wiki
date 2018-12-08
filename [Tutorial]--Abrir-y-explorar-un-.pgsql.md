@@ -9,7 +9,7 @@ sudo su - postgres
 createdb dvdrental
 logout
 
-*Importamos el fichero dvdrental.pgsql a la base de datos creada:
+# Importamos el fichero dvdrental.pgsql a la base de datos creada:
 
 psql -U dvdrental < dvdrental.pgsql
 
