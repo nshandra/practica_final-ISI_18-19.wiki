@@ -7,7 +7,7 @@ $ sudo apt-get install postgresql-client-common postgresql postgresql-contrib
 
 $ sudo su - postgres\
 $ createdb dvdrental\
-$ logout\
+$ logout
 
 # Importamos el fichero dvdrental.pgsql a la base de datos creada:
 
