@@ -25,7 +25,7 @@ clientes, empleados, etc.
 DOCUMENTACIÓN
 #############
 
-- Despliegue de Herok con Travis:
+- Despliegue de Heroku con Travis:
 https://docs.travis-ci.com/user/deployment/heroku
 
 
