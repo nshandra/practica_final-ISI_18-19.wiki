@@ -1,22 +1,22 @@
 Para poder abrir desde la shell el fichero dvdrental.pgsql:
 # Descargamos postgresql:
 
-sudo apt-get install postgresql-client-common postgresql postgresql-contrib
+$ sudo apt-get install postgresql-client-common postgresql postgresql-contrib
 
 # Creamos la base de datos dvdrental:
 
-sudo su - postgres
-$ createdb dvdrental
-logout;
+$ sudo su - postgres\
+$ createdb dvdrental\
+$ logout \
 
 # Importamos el fichero dvdrental.pgsql a la base de datos creada:
 
-psql -U dvdrental < dvdrental.pgsql
+$ psql -U dvdrental < dvdrental.pgsql
 
 # Ahora ya tenemos todos los datos metidos en la base de datos.
 Para explorarlo ponemos:
 
-psql dvdrental
+$ psql dvdrental
 
 # Para ver las tablas por ejemplo:
 
