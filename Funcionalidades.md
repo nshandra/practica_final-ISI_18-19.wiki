@@ -15,8 +15,27 @@ Adicionalmente, se puede proporcionar el precio de alquiler, o cuando va a estar
 
 IN: [str pelicula] | OUT: [bool disponible, double precio, str fechaDisponible]
 ---|---
+***
+### Filtrado de Películas
+Posibilidad de filtrar por actores, generos, directores, puntuación...etc.
+***
+### Puntuaciones
+Añadir sistema de puntuación, críticas o comentarios.
+***
+### Recomendaciones
+Necesitariamos establecer algún tipo de usuarios, para que podamos mostrar películas similares a las que este usuario haya puntuado bien, mismo género o mismos actores. Podemos mostrar películas mejor valoradas si no es un usuario identificado.
+***
+### Adición de péliculas
+Posibilidad de añadir nuevas películas por parte de los usuarios con un pequeño formulario, título, actores, género...etc
+***
+### Distancia entre actores
+Usar algoritmo ya dado para mostrar distancia entre actores, quizás a la hora de las recomendaciones, o simplemente como funcionalidad curiosa para los usuarios.
 
+***
 Requisitos de DB:
 * Es necesario integrar la base de datos de películas con la de dvdrental.
 * Tablas necesarias: film, inventory, rental.
+* Generar Tabla Id_pelicula Puntuacion Id_User
+* Tabla Id_User Nombre
+* Algoritmo de filtrado y recomendaciones
 ***
