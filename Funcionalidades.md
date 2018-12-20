@@ -23,7 +23,11 @@ Posibilidad de filtrar por actores, generos, directores, puntuación...etc.
 Añadir sistema de puntuación, críticas o comentarios.
 ***
 ### Recomendaciones
+
+Grupo: Jaime, Nazar y Alberto
+
 Necesitariamos establecer algún tipo de usuarios, para que podamos mostrar películas similares a las que este usuario haya puntuado bien, mismo género o mismos actores. Podemos mostrar películas mejor valoradas si no es un usuario identificado.
+
 ***
 ### Adición de péliculas
 Posibilidad de añadir nuevas películas por parte de los usuarios con un pequeño formulario, título, actores, género...etc
