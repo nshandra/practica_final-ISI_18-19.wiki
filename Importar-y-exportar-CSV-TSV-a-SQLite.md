@@ -14,7 +14,7 @@ Antes de importar el fichero es recomendable revisarlo para ver que no tiene err
 
 En caso de que el fichero tenga una cabecera con los nombres de los campos hay que eliminar esa linea antes de importar `sed -i '1d' [file]`. Esa linea se puede usar para la definición de los nombres de los campos de la tabla.
 
-A veces es necesario reemplazar caracteres como " por ' ya dan problemas (unterminated " quoted field).
+A veces es necesario reemplazar caracteres como " por ' ya que dan problemas (unterminated " quoted field).
 Esto se puede hacer con comandos de terminal como `sed` o con funciones de Buscar/Remplazar de un editor de texto.
 
 ```
