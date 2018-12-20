@@ -28,6 +28,14 @@ Grupo: Jaime, Nazar y Alberto
 
 Necesitariamos establecer algún tipo de usuarios, para que podamos mostrar películas similares a las que este usuario haya puntuado bien, mismo género o mismos actores. Podemos mostrar películas mejor valoradas si no es un usuario identificado.
 
+Tablas necesarias:
+
+TABLA: Clients | CAMPOS: clientID
+
+TABLA: Parameters | CAMPOS: paramID, clientID, parametros...
+
+TABLA: Titles | CAMPOS: titleID, Title, Year....
+
 ***
 ### Adición de péliculas
 Posibilidad de añadir nuevas películas por parte de los usuarios con un pequeño formulario, título, actores, género...etc
