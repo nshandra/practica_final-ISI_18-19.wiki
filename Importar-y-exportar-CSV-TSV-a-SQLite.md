@@ -10,7 +10,7 @@ Para TSV `.mode tabs`
 IMDb exporta su base de datos en TSV.
 
 ### Importar
-Antes de importar el fichero es recomendable revisarlo para ver no tiene errores. Si es un fichero grande se puede usar `head [file]` para ver las primeras lineas.
+Antes de importar el fichero es recomendable revisarlo para ver que no tiene errores. Si es un fichero grande se puede usar `head [file]` para ver las primeras lineas e incluso exportarlas a un fichero temporal para hacer pruebas de importación `head [file] > [tempfile]`.
 
 En caso de que el fichero tenga una cabecera con los nombres de los campos hay que eliminar esa linea antes de importar `sed -i '1d' [file]`. Esa linea se puede usar para la definición de los campos de la tabla.
 
