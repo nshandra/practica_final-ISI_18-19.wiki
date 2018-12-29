@@ -5,6 +5,8 @@ En esta pagina se detallan las tablas necesarias para las funcionalidades a impl
 La información referente a las películas proviene de la pagina IMDb, [aquí](https://www.imdb.com/interfaces/) se describen las tablas que usan y como descargar los ficheros TSV correspondientes.
 
 En principio ignoramos todas las entradas que no sean películas, por lo que la tabla referente a episodios se puede ignorar, lo mismo con la tabla de títulos traducidos (a no ser que alguna funcionalidad lo requiera).
+
+Hay que tener en cuenta el limite de 10000 filas en total para la base de datos en [Heroku](https://elements.heroku.com/addons/heroku-postgresql#dev).
 ***
 #### Tablas necesarias:
 
