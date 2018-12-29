@@ -1,0 +1,21 @@
+# Base de Datos
+
+En esta pagina se detallan las tablas necesarias para las funcionalidades a implementar, así como el interfaz que usaremos para acceder a dicha base de datos.
+
+La información referente a las películas proviene de la pagina IMDb, [aquí](https://www.imdb.com/interfaces/) se describen las tablas que usan y como descargar los ficheros TSV correspondientes.
+
+En principio ignoramos todas las entradas que no sean películas, por lo que la tabla referente a episodios se puede ignorar, lo mismo con la tabla de títulos traducidos (a no ser que alguna funcionalidad lo requiera).
+***
+#### Tablas necesarias:
+
+TABLA | CAMPOS
+---|---
+Movies | titleID, title, year, runtimeMinutes, genres
+Ratings | titleID, averageRating, numVotes
+Names | nameID, primaryName, birthYear, deathYear, primaryProfession
+Clients | clientID
+Parameters | paramID, clientID, parámetros (alg. recomendación)
+***
+#### Interfaz:
+TO DO
+***
