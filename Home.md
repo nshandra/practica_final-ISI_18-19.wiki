@@ -38,7 +38,7 @@ HERRAMIENTAS
 - Usaremos travis.
 
 - Usaremos heroku para desplegar nuestro sitio web. Heroku también nos permite crear BD gratis con PostgreSQL.
-Por elo, seguramente acabaremos teniendo la BD en PostgreSQL.
+Por ello, seguramente acabaremos teniendo la BD en PostgreSQL.
 
 - Usaremos JDBC para relacionar sql con java.
 
