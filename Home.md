@@ -1,3 +1,5 @@
+URL del sitio web: https://pfinalisi.herokuapp.com/
+
 ########
 OBJETIVO
 ########
@@ -41,7 +43,7 @@ Por elo, seguramente acabaremos teniendo la BD en PostgreSQL.
 - Usaremos JDBC para relacionar sql con java.
 
 #########
-SITIO WEB (https://pfinalisi.herokuapp.com/)
+SITIO WEB
 #########
 - Vamos a usar el framework spark-java.
 
