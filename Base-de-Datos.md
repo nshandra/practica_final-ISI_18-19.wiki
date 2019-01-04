@@ -16,7 +16,8 @@ TABLA | CAMPOS
 ---|---
 Movies | titleID, title, year, runtimeMinutes, genres
 Ratings | titleID, averageRating, numVotes
-Names | nameID, primaryName, birthYear, deathYear, primaryProfession
+Workers | nameID, primaryName, birthYear, deathYear, primaryProfession
+Works_in | nameID, titleID
 Clients | clientID
 Parameters | paramID, clientID, parámetros (alg. recomendación)
 ***
