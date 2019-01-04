@@ -17,7 +17,7 @@ TABLA | CAMPOS
 Movies | titleID, title, year, runtimeMinutes, genres
 Ratings | titleID, averageRating, numVotes
 Workers | nameID, primaryName, birthYear, deathYear, primaryProfession
-Works_in | nameID, titleID
+Works_in | nameID, titleID, workAs
 Clients | clientID
 Parameters | paramID, clientID, parámetros (alg. recomendación)
 ***
