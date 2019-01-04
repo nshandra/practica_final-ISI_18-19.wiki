@@ -20,6 +20,9 @@ Clients | clientID
 Workers | nameID, primaryName, birthYear, deathYear, primaryProfession
 Works_in | nameID, titleID, workAs
 ***
+#### Diagrama ER:
+![IMDb.jpeg](https://github.com/nshandra/practica_final-ISI_18-19/blob/master/Database/IMDb.jpeg)
+***
 #### Interfaz:
 TO DO
 ***
