@@ -25,6 +25,13 @@ Añadir sistema de puntuación, críticas o comentarios.
 Grupo: Jaime, Nazar y Alberto
 
 Necesitaríamos establecer algún tipo de usuarios, para que podamos mostrar películas similares a las que este usuario haya puntuado. Podemos mostrar las películas mejor valoradas si no es un usuario identificado o no ha puntuado todavía.
+
+#### Clase Java
+```
+class SlopeOneFilter {
+
+}
+```
 ***
 ### Adición de películas
 
