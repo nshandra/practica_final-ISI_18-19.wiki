@@ -14,8 +14,8 @@ Hay que tener en cuenta el limite de 10000 filas en total para la base de datos 
 
 TABLA | CAMPOS
 ---|---
-Movies | titleID, title, year, runtimeMinutes, genres, averageRating, numVotes
-Ratings | titleID, clientID, score
+Movies | titleID, title, year, runtimeMinutes, averageRating, numVotes, genres
+Ratings | ratingID, titleID, clientID, score
 Clients | clientID
 Workers | nameID, primaryName, birthYear, deathYear, primaryProfession
 Works_in | nameID, titleID, workAs
