@@ -53,7 +53,7 @@ Grupo: Carlos, Álvaro y Víctor
    * **Parámetro:** `String` año
    * **Devuelve:** `ArrayList de Strings` peliculas
 
-3. Función que, dado el nombre de un actor/actriz, devuelva las películas en las que aparece.
+3. Función que, dado el nombre de un actor/actriz, devuelva todas las películas en las que aparece.
    * _filtrarPorActorActriz()_
    * **Parámetro:** `String` nombreActorActriz
    * **Devuelve:** `ArrayList de Strings` peliculas
