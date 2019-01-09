@@ -43,7 +43,10 @@ Posibilidad de añadir nuevas películas por parte de los usuarios con un peque�
 
 Grupo: Carlos, Álvaro y Víctor
 
-TO DO
+1. Función que dado el nombre de una película, devuelva todos los campos (si es posible) que tenemos de ella.
+   _buscarPorPelicula()_
+   Parámetro: String nombrePelicula
+   Devuelve: (ArrayList de Strings, un String por cada campo... A DEFINIR) camposPelicula 
 ***
 ### TO DO
 
