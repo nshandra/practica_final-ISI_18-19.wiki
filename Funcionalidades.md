@@ -46,7 +46,7 @@ Grupo: Carlos, Álvaro y Víctor
 1. Función que dado el nombre de una película, devuelva todos los campos (si es posible) que tenemos de ella.
    * _buscarPorPelicula()_
    * **Parámetro:** `String` nombrePelicula
-   * **Devuelve:** `(ArrayList de Strings, un String por cada campo... A DEFINIR)` camposPelicula 
+   * **Devuelve:** `ArrayList de Strings` camposPelicula 
 ***
 ### TO DO
 
