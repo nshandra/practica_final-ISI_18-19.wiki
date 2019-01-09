@@ -46,7 +46,12 @@ Grupo: Carlos, Álvaro y Víctor
 1. Función que, dado el nombre de una película, devuelva todos los campos (si es posible) que tenemos de ella.
    * _filtrarPorPelicula()_
    * **Parámetro:** `String` nombrePelicula
-   * **Devuelve:** `ArrayList de Strings` camposPelicula 
+   * **Devuelve:** `ArrayList de Strings` camposPelicula
+
+2. Función que, dado un año, devuelva todos las películas de dicho año.
+   * _filtrarPorAño()_
+   * **Parámetro:** `String` año
+   * **Devuelve:** `ArrayList de Strings` peliculas
 ***
 ### TO DO
 
