@@ -30,6 +30,30 @@ Necesitaríamos establecer algún tipo de usuarios, para que podamos mostrar pel
 ```
 class SlopeOneFilter {
 
+	Map<Integer, Map<Integer, Double>> data;
+	// userID | titleID | score
+
+	Map<Integer, Map<Integer, Double>> diffMap;
+	// titleID | titleID | difference
+
+	Map<Integer, Map<Integer, Integer>> weightMap;
+	// titleID | titleID | weight
+
+	Map<Integer, Map<Integer, Double>> predictions;
+	// userID | titleID | prediction
+
+	void buildMaps(){
+		// Crear diffMap y weightMap a partir de data.
+	}
+
+	void predict(int user) {
+		// Crear predictions para ese usuario determinado.
+	}
+
+	void recommend(int user, int nItems) {
+		// Mostrar nItems predicciones con mayor puntuación.
+	}
+
 }
 ```
 ***
