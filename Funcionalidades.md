@@ -82,7 +82,7 @@ Grupo: Carlos, Álvaro y Víctor
    * **Parámetro:** `String` nombreActorActriz
    * **Devuelve:** `ArrayList de Strings` peliculas
 ***
-### Cálculo de distancia entre actores/películas.
+### Cálculo de distancia entre actores/películas
 
 Grupo: Jonathan y Pablo
 
