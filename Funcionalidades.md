@@ -82,8 +82,17 @@ Grupo: Carlos, Álvaro y Víctor
    * **Parámetro:** `String` nombreActorActriz
    * **Devuelve:** `ArrayList de Strings` peliculas
 ***
-### Cálculo de distancia entre actores.
+### Cálculo de distancia entre actores/películas.
 
 Grupo: Jonathan y Pablo
 
+Cálculo de la distancia entre dos actores o películas, basado en Teoría de Grafos. Sigue el siguiente procedimiento:
+1. Se pedirá al usuario introducir en un formulario dos nombres (de momento exactos).
+2. Nuestro programa se encargará de crear un grafo dada la tabla `film_actors.txt`, extraída directamente de `IMDb.db`, gracias a los comandos que se encuentran en `film_actors_query.txt`. Se guardarán nodos (*vertex*) y enlaces entre nodos vecinos (*edges*), formando así el grafo (todo gracias a la clase `Graph.java`).
+3. Dado el primer nombre del form, y gracias a la clase `PathFinder.java`, se irán calculando distancias relativas a este elemento dado (nodo).
+4. Dado el segundo nombre del form, se comprobará si existe o no camino (*path*) de un nodo al otro. 
+
+*Nota* --> en un futuro se implementará la función `nameChecker`, la cual nos permitirá no tener que introducir el nombre exacto de la película o actor. Dos ideas: 
+* Poder introducir solo una palabra, y buscar en la BD entorno a ella.
+* Poder introducir el nombre mal (p.e. Leonardo Di Caprio VS Leonardo DiCaprio) y poder ofrecer soluciones.
 ***
