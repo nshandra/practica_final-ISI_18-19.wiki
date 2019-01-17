@@ -8,7 +8,7 @@ Para evitar caer en la "trampa" de pensar como usuarios finales creo que es buen
 Así las funcionalidades propuestas no quedarían limitadas por interfaces web u otros elementos que quedan fuera del foco de la practica.
 
 ***
-### Filtrado de Películas
+### Filtrado / Búsqueda de Películas
 
 Grupo: Álvaro y Miguel
 
