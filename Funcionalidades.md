@@ -92,7 +92,7 @@ Cálculo de la distancia entre dos actores o películas, basado en Teoría de Gr
 3. Dado el primer nombre del form, y gracias a la clase `PathFinder.java`, se irán calculando distancias relativas a este elemento dado (nodo).
 4. Dado el segundo nombre del form, se comprobará si existe o no camino (*path*) de un nodo al otro. 
 
-*Nota* --> en un futuro se implementará la función `nameChecker`, la cual nos permitirá no tener que introducir el nombre exacto de la película o actor. Dos ideas: 
-* Poder introducir solo una palabra, y buscar en la BD entorno a ella.
-* Poder introducir el nombre mal (p.e. Leonardo Di Caprio VS Leonardo DiCaprio) y poder ofrecer soluciones.
+*Nota* --> implementado el método `nameChecker`, el cual nos permite no tener que introducir el nombre exacto de la película o actor. Dos ideas: 
+* Poder introducir solo la parte del *string* que se sepa seguro (p.e. 'Arnold S' para Arnold Schwarzenegger) y buscar en la BD entorno a ella, ofreciendo los distintos resultados.
+* Poder introducir el nombre mal (p.e. Leonardo Di Caprio VS Leonardo DiCaprio) y poder ofrecer soluciones --> posible implementación futura.
 ***
