@@ -13,6 +13,11 @@ Así las funcionalidades propuestas no quedarían limitadas por interfaces web u
 Grupo: Álvaro y Miguel
 
 Posibilidad de filtrar por actores, géneros, directores, puntuación...etc.
+
+1. Filtrar por nombre de la película.
+2. Filtrar por año de estreno de la película.
+3. Filtrar por nombre del actor/actriz que aparece en la película.
+(En construcción...)
 ***
 ### Puntuaciones
 
