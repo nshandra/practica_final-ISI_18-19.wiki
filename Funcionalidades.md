@@ -86,6 +86,11 @@ Grupo: Carlos, Álvaro y Víctor
    * _filtrarPorActorActriz()_
    * **Parámetro:** `String` nombreActorActriz
    * **Devuelve:** `ArrayList de Strings` peliculas
+
+4. Función que guarda en un hashMap la informacion almacenada en la tabla `Ratings`. Esta función se llamara en el constructor de la clase `SlopeOneFilter`.
+   * _makeDataHashMap(Map<Integer, Map<Integer, Double>> data)_
+   * **Parámetro:** `Map<Integer, Map<Integer, Double>>` data - Mapa que almacena la tabla `Ratings`.
+   * **Devuelve:** `void`
 ***
 ### Cálculo de distancia entre actores/películas
 
