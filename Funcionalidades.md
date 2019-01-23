@@ -18,6 +18,9 @@ Posibilidad de filtrar por actores, géneros, directores, puntuación...etc.
 2. Filtrar por año de estreno de la película.
 3. Filtrar por nombre del actor/actriz que aparece en la película.
 (En construcción...)
+4.Filtrar por duración de la película(En construcción...)
+5.Filtrar por género(En construcción...)
+6.Filtrar por valoración(En construcción...)
 ***
 ### Puntuaciones
 
