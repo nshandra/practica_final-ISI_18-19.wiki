@@ -125,7 +125,7 @@ Grupo: Carlos, Álvaro y Víctor
    * **Devuelve:** `ArrayList de Strings` peliculas
 
 7. Función que, dada un número, devuelva las películas con una valoración mayor a ese número
-   * _filtrarPorActorActriz()_
+   * _filtrarPorValoracion()_
    * **Parámetro:** `Float` valoracion
    * **Devuelve:** `ArrayList de Strings` peliculas
 
