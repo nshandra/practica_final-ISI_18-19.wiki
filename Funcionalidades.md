@@ -114,6 +114,21 @@ Grupo: Carlos, Álvaro y Víctor
    * **Parámetro:** `Map<Integer, Map<Integer, Double>>` data - Mapa que almacena la tabla `Ratings`.
    * **Devuelve:** `void`
 
+5. Función que, dada una duración en minutos, devuelva las películas con una duración inferior a esos minutos.
+   * _filtrarPorDuracion()_
+   * **Parámetro:** `int` duracion
+   * **Devuelve:** `ArrayList de Strings` peliculas
+
+6. Función que, dado el genero, devuelva todas las películas de ese género
+   * _filtrarPorGenero()_
+   * **Parámetro:** `String` genero
+   * **Devuelve:** `ArrayList de Strings` peliculas
+
+7. Función que, dada un número, devuelva las películas con una valoración mayor a ese número
+   * _filtrarPorActorActriz()_
+   * **Parámetro:** `Float` valoracion
+   * **Devuelve:** `ArrayList de Strings` peliculas
+
 ***
 ### Cálculo de distancia entre actores/películas
 
