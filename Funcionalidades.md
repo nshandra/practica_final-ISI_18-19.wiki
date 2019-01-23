@@ -31,6 +31,19 @@ Posibilidad de filtrar por actores, géneros, directores, puntuación...etc.
 Grupo: Juan, Andrés y Raquel
 
 Añadir sistema de puntuación, críticas o comentarios.
+
+1. Función que guarda en un array de integer las puntuaciones que tiene una película en concreto.
+   * Parámetro: Nombre de la película
+   * Devuelve: Puntuaciones de la película especificada por su nombre
+
+2. Función que añade a la tabla ratings
+   * Parémtros: ID_Usuario,ID_Pelicula,puntuación
+   * Devuelve: Nada
+
+3. Función que añade a la tabla ratings
+   * Parémtros: ID_Usuario,ID_Pelicula,comentario
+   * Devuelve: Nada
+
 ***
 ### Recomendaciones
 
@@ -98,6 +111,7 @@ Grupo: Carlos, Álvaro y Víctor
    * _makeDataHashMap(Map<Integer, Map<Integer, Double>> data)_
    * **Parámetro:** `Map<Integer, Map<Integer, Double>>` data - Mapa que almacena la tabla `Ratings`.
    * **Devuelve:** `void`
+
 ***
 ### Cálculo de distancia entre actores/películas
 
