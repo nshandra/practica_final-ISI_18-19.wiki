@@ -32,20 +32,6 @@ Grupo: Juan, Andrés y Raquel
 
 Añadir sistema de puntuación, críticas o comentarios.
 
-1. Función que guarda en un array de integer las puntuaciones que tiene una película en concreto.
-   * Parámetro: Nombre de la película
-   * Devuelve: Puntuaciones de la película especificada por su nombre
-
-2. Función que añade a la tabla ratings
-   * Parámetros: ID_Usuario,ID_Pelicula,puntuación
-   * Devuelve: Nada
-
-3. Función que añade a la tabla comments
-   * Parámetros: ID_Usuario,ID_Pelicula,comentario
-   * Devuelve: Nada
-
-Creamos para el punto 3 la tabla comments, con ID_Pelicula, ID_Usuario y comentario
-
 ***
 ### Recomendaciones
 
@@ -128,6 +114,20 @@ Grupo: Carlos, Álvaro y Víctor
    * _filtrarPorValoracion()_
    * **Parámetro:** `Float` valoracion
    * **Devuelve:** `ArrayList de Strings` peliculas
+
+8. Función que guarda en un array de integer las puntuaciones que tiene una película en concreto.
+   * Parámetro: Nombre de la película
+   * Devuelve: Puntuaciones de la película especificada por su nombre
+
+9. Función que añade a la tabla ratings
+   * Parámetros: ID_Usuario,ID_Pelicula,puntuación
+   * Devuelve: Nada
+
+10. Función que añade a la tabla comments
+   * Parámetros: ID_Usuario,ID_Pelicula,comentario
+   * Devuelve: Nada
+
+Creamos para el punto 10 la tabla comments, con ID_Pelicula, ID_Usuario y comentario
 
 ***
 ### Cálculo de distancia entre actores/películas
