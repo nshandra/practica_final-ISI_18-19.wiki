@@ -37,12 +37,14 @@ Añadir sistema de puntuación, críticas o comentarios.
    * Devuelve: Puntuaciones de la película especificada por su nombre
 
 2. Función que añade a la tabla ratings
-   * Parémtros: ID_Usuario,ID_Pelicula,puntuación
+   * Parámetros: ID_Usuario,ID_Pelicula,puntuación
    * Devuelve: Nada
 
-3. Función que añade a la tabla ratings
-   * Parémtros: ID_Usuario,ID_Pelicula,comentario
+3. Función que añade a la tabla comments
+   * Parámetros: ID_Usuario,ID_Pelicula,comentario
    * Devuelve: Nada
+
+Creamos para el punto 3 la tabla comments, con ID_Pelicula, ID_Usuario y comentario
 
 ***
 ### Recomendaciones
