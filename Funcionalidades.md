@@ -81,17 +81,17 @@ Posibilidad de añadir nuevas películas por parte de los usuarios con un peque�
 Grupo: Carlos, Álvaro y Víctor
 
 1. Función que, dado el nombre de una película, devuelva todos los campos (si es posible) que tenemos de ella.
-   * _filtrarPorPelicula()_
+   * _filterByName()_
    * **Parámetro:** `String` nombrePelicula
    * **Devuelve:** `ArrayList de Strings` camposPelicula
 
 2. Función que, dado un año, devuelva todos las películas de dicho año.
-   * _filtrarPorAño()_
+   * _filterByYear()_
    * **Parámetro:** `String` año
    * **Devuelve:** `ArrayList de Strings` peliculas
 
 3. Función que, dado el nombre de un actor/actriz, devuelva todas las películas en las que aparece.
-   * _filtrarPorActorActriz()_
+   * _filterByActorActress()_
    * **Parámetro:** `String` nombreActorActriz
    * **Devuelve:** `ArrayList de Strings` peliculas
 
@@ -101,17 +101,17 @@ Grupo: Carlos, Álvaro y Víctor
    * **Devuelve:** `void`
 
 5. Función que, dada una duración en minutos, devuelva las películas con una duración inferior a esos minutos.
-   * _filtrarPorDuracion()_
+   * _filterByDuration()_
    * **Parámetro:** `int` duracion
    * **Devuelve:** `ArrayList de Strings` peliculas
 
 6. Función que, dado el genero, devuelva todas las películas de ese género
-   * _filtrarPorGenero()_
+   * _filterByGenre()_
    * **Parámetro:** `String` genero
    * **Devuelve:** `ArrayList de Strings` peliculas
 
 7. Función que, dada un número, devuelva las películas con una valoración mayor a ese número
-   * _filtrarPorValoracion()_
+   * _filterByRating()_
    * **Parámetro:** `Float` valoracion
    * **Devuelve:** `ArrayList de Strings` peliculas
 
