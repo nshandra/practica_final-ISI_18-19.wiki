@@ -85,21 +85,21 @@ Grupo: Carlos, Álvaro y Víctor
    * **Parámetro:** `String` nombrePelicula
    * **Devuelve:** `ArrayList de Strings` camposPelicula
 
-   Hecho, solo falta cambiar el nombre
+   Hecho.
 
 2. Función que, dado un año, devuelva todos las películas de dicho año.
    * _filterByYear()_
    * **Parámetro:** `String` año
    * **Devuelve:** `ArrayList de Strings` peliculas
 
-   Hecho, solo falta cambiar el nombre
+   Hecho.
 
 3. Función que, dado el nombre de un actor/actriz, devuelva todas las películas en las que aparece.
    * _filterByActorActress()_
    * **Parámetro:** `String` nombreActorActriz
    * **Devuelve:** `ArrayList de Strings` peliculas
 
-   Hecho, solo falta cambiar el nombre
+   Hecho.
 
 4. Función que guarda en un hashMap la informacion almacenada en la tabla `Ratings`. Esta función se llamara en el constructor de la clase `SlopeOneFilter`.
    * _makeDataHashMap(Map<Integer, Map<Integer, Double>> data)_
@@ -111,7 +111,7 @@ Grupo: Carlos, Álvaro y Víctor
    * **Parámetro:** `int` duracion
    * **Devuelve:** `ArrayList de Strings` peliculas
 
-   Hecho, solo falta cambiar el nombre
+   Hecho.
 
 6. Función que, dado el genero, devuelva todas las películas de ese género
    * _filterByGenre()_
@@ -123,7 +123,7 @@ Grupo: Carlos, Álvaro y Víctor
    * **Parámetro:** `Float` valoracion
    * **Devuelve:** `ArrayList de Strings` peliculas
 
-   Hecho, solo falta cambiar el nombre
+   Hecho.
   
 
 8. Función que guarda en un integer la media de las puntuaciones que tiene una película en concreto.
