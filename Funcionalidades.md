@@ -130,6 +130,8 @@ Grupo: Carlos, Álvaro y Víctor
    * Parámetro: Nombre de la película
    * Devuelve: La media de sus puntuaciones 
 
+   Hecho.
+
 9. Función que añade a la tabla ratings, si ya existía se debe modificar
    * Parámetros: ID_Usuario,ID_Pelicula,puntuación
    * Devuelve: Nada
