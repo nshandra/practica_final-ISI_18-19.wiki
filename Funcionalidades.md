@@ -115,17 +115,29 @@ Grupo: Carlos, Álvaro y Víctor
    * **Parámetro:** `Float` valoracion
    * **Devuelve:** `ArrayList de Strings` peliculas
 
-8. Función que guarda en un array de integer las puntuaciones que tiene una película en concreto.
+8. Función que guarda en un integer la media de las puntuaciones que tiene una película en concreto.
    * Parámetro: Nombre de la película
-   * Devuelve: Puntuaciones de la película especificada por su nombre
+   * Devuelve: La media de sus puntuaciones 
 
-9. Función que añade a la tabla ratings
+9. Función que añade a la tabla ratings, si ya existía se debe modificar
    * Parámetros: ID_Usuario,ID_Pelicula,puntuación
    * Devuelve: Nada
 
 10. Función que añade a la tabla comments
    * Parámetros: ID_Usuario,ID_Pelicula,comentario
    * Devuelve: Nada
+
+11. Función que añade un id_usuario a la tabla Users si no existe, si exixtía no dabe hacer nada
+  *Parámetros: ID_Usuario
+  *Devuelve: nada
+
+12. Dada una pelicula (id/nombre, nos es indiferente) nos devuelva un array de arrays de comentarios, formado por en la primera columna, el usuario que dejo el comentario y en la segunda columna el comentario.
+  *Parámetros: id/name film
+  *Devuelve: array de arrays, user, comentario
+
+13. Dada una peliciula (id/nombre, nos es indiferente), y una puntuación, debe actualizar la base de datos pelculas, con la nueva puntuacion calculada
+  *Parámetros: id/name film, int media.
+  *Devuelve: nada
 
 Creamos para el punto 10 la tabla comments, con ID_Pelicula, ID_Usuario y comentario
 
