@@ -178,19 +178,32 @@ Grupo: Carlos, Álvaro y Víctor
 Creamos para el punto 10 la tabla comments, con ID_Pelicula, ID_Usuario y comentario
 
 ***
-### Cálculo de distancia entre actores/películas
+## Grafos (cálculo de distancias, filtrado e información sobre grafos)
 
 Grupo: Jonathan y Pablo
 
-Cálculo de la distancia entre dos actores o películas, basado en Teoría de Grafos. Sigue el siguiente procedimiento:
-1. Se pedirá al usuario introducir en un formulario dos nombres (de momento exactos).
+### Cálculo de la distancia entre dos actores o películas (o actor y película)
+Está basado en la Teoría de Grafos. Sigue el siguiente procedimiento:
+
+1. Se pedirá al usuario introducir en un formulario dos nombres. Gracias al método `nameChecker`, no tenemos por que introducir el nombre exacto la película/actor. Basta con introducir una palabra correcta, o una parte de todo el string que se sepa seguro. Se ofrecerán diferentes coincidencias a elegir (p.e. 'Mark' si no se sabe 'Mark Wahlberg', o 'Arnold S' si no sabemos 'Arnold Schwarzenegger'). En estos casos buscamos en IMDb.db.
+
 2. Nuestro programa se encargará de crear un grafo dada la tabla `film_actors.txt`, extraída directamente de `IMDb.db`, gracias a los comandos que se encuentran en `film_actors_query.txt`. Se guardarán nodos (*vertex*) y enlaces entre nodos vecinos (*edges*), formando así el grafo (todo gracias a la clase `Graph.java`).
+
 3. Dado el primer nombre del form, y gracias a la clase `PathFinder.java`, se irán calculando distancias relativas a este elemento dado (nodo).
+
 4. Dado el segundo nombre del form, se comprobará si existe o no camino (*path*) de un nodo al otro. 
 
-*Nota* --> implementado el método `nameChecker`, el cual nos permite no tener que introducir el nombre exacto de la película o actor. Dos ideas: 
-* Poder introducir solo la parte del *string* que se sepa seguro (p.e. 'Arnold S' para Arnold Schwarzenegger) y buscar en la BD entorno a ella, ofreciendo los distintos resultados.
-* Poder introducir el nombre mal (p.e. Leonardo Di Caprio VS Leonardo DiCaprio) y poder ofrecer soluciones --> posible implementación futura.
-***
-TAREA.
-Realizar una tabla comentarios que relacione los clientes con las peliculas
+5. Se mostrará en un nuevo html el camino más corto de un nodo a otro y su distancia. En caso de no haber camino, se mostrará mensaje apropiado (no coincidencia o uso erróneo).
+
+## Filtrado mediante el uso de grafos
+
+Aquí tenemos dos ejemplos, según orden de aparición en el html:
+1. Se pedirá al usuario un nombre de película o actor. Se obtendrán los actores que han trabajado en esa película, o películas en las que ha trabajado ese actor. Aquí hacemos uso de nuestro propio método `doGraphFilter`. 
+2. Se pedirá al usuario un número. Con él, y gracias al método `doRanking`, se obtendrán actores que han trabajado en X o más películas, y el número de películas totales. 
+
+## Información sobre el grafo
+En este apartado, gracias a la ayuda de `Graph.java`, `SmallWorld.java` y `Performer.java` obtendremos información relativa a nuestro grafo total (suma de diferentes subgrafos). Cuenta con los siguientes apartados:
+* Número de nodos (vértices) --> nodos totales del grafo (películas + actores/actrices).
+* Número de enlaces (edges) --> enlaces totales entre nodos (actores y películas).
+* Grado máximo --> nodo con mayor número de vecinos en todo el grafo total.
+* Grado medio --> media de vecinos por cada nodo.
