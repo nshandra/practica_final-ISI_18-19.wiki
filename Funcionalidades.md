@@ -85,8 +85,12 @@ Grupo: Lydia, Cristina, Borja y Adrián
 
 Posibilidad de añadir nuevas películas por parte de los usuarios con un pequeño formulario, título, actores, género...etc
 
-1º) Buscar si la película ya está en la BD. Filtrado por título y año (introducidos que coincidan o no con una entrada). Devolver boolean.
-2º) Si no coinciden con ninguna entrada, crear nueva con: título, año, género y actores que participan.
+1º) Buscar si la película ya está en la BD.
+* Filtrado por **título** y **año** (introducidos que coincidan o no con una entrada). 
+* Devolver boolean.
+
+2º) Si no coinciden con ninguna entrada:
+* Crear nueva con: **título**, **año**, **género** y **actores** que participan.
 
 ***
 ### Interfaz SQL-Java
