@@ -159,9 +159,13 @@ Grupo: Carlos, Álvaro y Víctor
    * Parámetros: ID_Usuario,ID_Pelicula,comentario
    * Devuelve: Nada
 
+   Hecho
+
 11. Función que añade un id_usuario a la tabla Users si no existe, si exixtía no dabe hacer nada
   *Parámetros: ID_Usuario
   *Devuelve: nada
+
+  Hecho
 
 12. Dada una pelicula (id/nombre, nos es indiferente) nos devuelva un array de arrays de comentarios, formado por en la primera columna, el usuario que dejo el comentario y en la segunda columna el comentario.
   *Parámetros: id/name film
