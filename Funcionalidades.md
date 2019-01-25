@@ -192,3 +192,5 @@ Cálculo de la distancia entre dos actores o películas, basado en Teoría de Gr
 * Poder introducir solo la parte del *string* que se sepa seguro (p.e. 'Arnold S' para Arnold Schwarzenegger) y buscar en la BD entorno a ella, ofreciendo los distintos resultados.
 * Poder introducir el nombre mal (p.e. Leonardo Di Caprio VS Leonardo DiCaprio) y poder ofrecer soluciones --> posible implementación futura.
 ***
+TAREA.
+Realizar una tabla comentarios que relacione los clientes con las peliculas
