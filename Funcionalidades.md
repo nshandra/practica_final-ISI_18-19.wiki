@@ -135,6 +135,8 @@ Grupo: Carlos, Álvaro y Víctor
    * **Parámetro:** `String` genero
    * **Devuelve:** `ArrayList de Strings` peliculas
 
+   Hecho.
+
 7. Función que, dada un número, devuelva las películas con una valoración mayor a ese número
    * _filterByRating()_
    * **Parámetro:** `Float` valoracion
