@@ -171,6 +171,8 @@ Grupo: Carlos, Álvaro y Víctor
   *Parámetros: id/name film
   *Devuelve: array de arrays, user, comentario
 
+   Hecho
+
 13. Dada una peliciula (id/nombre, nos es indiferente), y una puntuación, debe actualizar la base de datos pelculas, con la nueva puntuacion calculada
   *Parámetros: id/name film, int media.
   *Devuelve: nada
