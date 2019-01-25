@@ -153,6 +153,8 @@ Grupo: Carlos, Álvaro y Víctor
    * Parámetros: ID_Usuario,ID_Pelicula,puntuación
    * Devuelve: Nada
 
+   Hecho
+
 10. Función que añade a la tabla comments
    * Parámetros: ID_Usuario,ID_Pelicula,comentario
    * Devuelve: Nada
