@@ -18,4 +18,8 @@ nuestra BD. Podemos ver que ya está creada y, lógicamente, vacía. También po
 ### Paso 3:
 
 Finalmente, vamos a importar los datos de nuestro fichero _IMDb_psql.sql_ a la BD recién creada en Heroku. Para ello,
-ejecutamos desde el terminal `heroku pg:psql --app <nombre-app> < IMDb_psql.sql` (este proceso puede tardar bastante, unos 30-45 min).
+ejecutamos desde el terminal:
+
+ `heroku pg:psql --app <nombre-app> < IMDb_psql.sql` 
+
+(Este proceso puede tardar bastante, unos 30-45 min).
