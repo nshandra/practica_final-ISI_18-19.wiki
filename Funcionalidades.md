@@ -32,6 +32,15 @@ Grupo: Juan, Andrés y Raquel
 
 Añadir sistema de puntuación, críticas o comentarios.
 
+Se han generado las tablas necesarias:
+-Usuarios(id_user)
+-Scores(id_user, id_film, score); donde la combinacion de id_user e id_film sera la clae primaria, permiiendo una sola votacion por usuario y peli
+-Comentarios(id_comment, id_user, id_film, text); en este caso se permite que los usuarios comenten mas de una vez una pelicula.
+
+Las funciones se han implementado de tal manera, que la acceder a la info de una pelicula nos permita comentarla y puntuarla mediante unos formularios simles. Debajo de esta posibilidad se mostraran los mensajes de todos los usuarios.
+Un usuario solo puntua una vez una pelicula, despues se debe cambiar la puntuacion, pero si puede comentar más de una vez. Si llega un mensaje de un usuario no registrado, suponemos que es un usuario nuevo y lo añadimos a nuestras talas.  
+
+
 ***
 ### Recomendaciones
 
