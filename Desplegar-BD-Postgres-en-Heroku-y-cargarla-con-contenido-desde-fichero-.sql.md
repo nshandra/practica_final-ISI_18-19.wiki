@@ -13,4 +13,9 @@ Lo primero es instalar Heroku CLI (Command Line Interface), el cual nos permitir
 Ahora vamos a desplegar una BD Postgres en Heroku. Para ello, primero iniciamos sesión en Heroku y vamos a la pestaña **Resources** -> **Addons** -> Buscamos por _Heroku Postgres_ y pulsamos en **Provision**. Esto nos creará una BD Postgres (vacía) para usar en nuestra app.
 
 Si ahora pinchamos en el addon de _Heroku Postgres_, este nos lleva a la página de control/administración de
-nuestra BD. Podemos ver que ya está creada y, lógicamente, vacía. También podemos comprobarlo desde el terminal con `heroku addons` que el addon se añadió correctamente.
+nuestra BD. Podemos ver que ya está creada y, lógicamente, vacía. También podemos comprobar desde el terminal con `heroku addons` que el addon se añadió correctamente.
+
+### Paso 3:
+
+Ahora vamos a importar los datos de nuestro fichero _IMDb_psql.sql_ a la BD recién creada en Heroku. Para ello,
+ejecutamos desde el terminal `heroku pg:psql --app <nombre-app> < IMDb_psql.sql` (este proceso puede tardar bastante, unos 30-45 min).
