@@ -2,11 +2,11 @@
 
 Lo primero es instalar Heroku CLI (Command Line Interface), el cual nos permitirá administrar nuestra app desde un terminal. Para ello, abrimos un terminal y ejecutamos los siguientes comandos:
 
-   1. `sudo snap install --classic heroku`
+   1. `sudo snap install --classic heroku` (Instalamos Heroku CLI)
 
-   2. `heroku --version`
+   2. `heroku --version` (Verificamos que la instalación se ha hecho correctamente)
 
-   3. `heroku login`
+   3. `heroku login` (Iniciamos sesión para poder administrar nuestra app)
 
 ### Paso 2:
 
