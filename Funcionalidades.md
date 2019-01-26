@@ -209,5 +209,6 @@ Aquí tenemos dos ejemplos, según orden de aparición en el html:
 En este apartado, gracias a la ayuda de `Graph.java`, `SmallWorld.java` y `Performer.java` obtendremos información relativa a nuestro grafo total (suma de diferentes subgrafos). Cuenta con los siguientes apartados:
 * Número de nodos (vértices) --> nodos totales del grafo (películas + actores/actrices).
 * Número de enlaces (edges) --> enlaces totales entre nodos (actores y películas).
-* Grado máximo --> nodo con mayor número de vecinos en todo el grafo total.
+* Grado máximo --> nodo con mayor número de vecinos en todo el grafo total + nombre del nodo. Esto es el equivalente a la película con más actores, o actor que ha trabajado en más películas.
+* Grado mínimo --> nodo con menor número de vecinos en todo el grafo total + nombre del nodo. La inversa del anterior.
 * Grado medio --> media de vecinos por cada nodo.
