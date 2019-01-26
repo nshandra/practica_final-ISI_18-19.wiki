@@ -23,3 +23,6 @@ ejecutamos desde el terminal:
  `heroku pg:psql --app <nombre-app> < IMDb_psql.sql` 
 
 (Este proceso puede tardar bastante, unos 30-45 min).
+
+_Nota: En este último comando se ha dado por hecho que nos encontramos en el directorio Database. Si no es así, en _
+_`IMDb_psql.sql` hay que poner el path hasta llegar a dicho fichero._
