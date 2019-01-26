@@ -24,5 +24,5 @@ ejecutamos desde el terminal:
 
 (Este proceso puede tardar bastante, unos 30-45 min).
 
-_Nota: En este último comando se ha dado por hecho que nos encontramos en el directorio Database. Si no es así, en _
-_`IMDb_psql.sql` hay que poner el path hasta llegar a dicho fichero._
+_Nota: En este último comando se ha dado por hecho que nos encontramos en el directorio Database. Si no es así,_
+_en `IMDb_psql.sql` hay que poner el path hasta llegar a dicho fichero._
