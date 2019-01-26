@@ -26,3 +26,9 @@ ejecutamos desde el terminal:
 
 _Nota: en este último comando se ha dado por hecho que nos encontramos en el directorio Database. Si no es así,_
 _en `IMDb_psql.sql` hay que poner el path hasta llegar a dicho fichero._
+
+
+### Fuentes:
+* Instalación de Heroku CLI: https://devcenter.heroku.com/articles/heroku-cli
+* Despliegue de BD Postgres en Heroku: https://devcenter.heroku.com/articles/heroku-postgresql
+* Importar contenido desde fichero .sql a BD Postgres en Heroku: https://stackoverflow.com/questions/20508898/how-can-i-import-a-sql-file-into-my-heroku-postgres-database
