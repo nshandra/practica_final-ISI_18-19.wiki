@@ -179,6 +179,8 @@ Grupo: Carlos, Álvaro y Víctor
   *Parámetros: id/name film, int media.
   *Devuelve: nada
 
+Hecho
+
 Creamos para el punto 10 la tabla comments, con ID_Pelicula, ID_Usuario y comentario
 
 ***
