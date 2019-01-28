@@ -215,7 +215,7 @@ En este apartado, gracias a la ayuda de `Graph.java`, `SmallWorld.java` y `Perfo
 * Grado mínimo --> nodo con menor número de vecinos en todo el grafo total + nombre del nodo. La inversa del anterior.
 * Grado medio --> media de vecinos por cada nodo.
 
-## Tests
+## Tests (de la funcionalidad grafos)
 En este apartado, hablaremos sobre los distintos tests implementados. El SUT sobre el que se ha trabajado han sido la clase principal de grafos, 'GraphFuncionality.java', y las principales clases que utiliza: 'Graph.java', 'Pathfinder.java', 'In.java'...
 Diferenciaremos dos tipos: tests de** caja negra** y de **caja blanca**.
 
