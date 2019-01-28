@@ -214,3 +214,17 @@ En este apartado, gracias a la ayuda de `Graph.java`, `SmallWorld.java` y `Perfo
 * Grado máximo --> nodo con mayor número de vecinos en todo el grafo total + nombre del nodo. Esto es el equivalente a la película con más actores, o actor que ha trabajado en más películas.
 * Grado mínimo --> nodo con menor número de vecinos en todo el grafo total + nombre del nodo. La inversa del anterior.
 * Grado medio --> media de vecinos por cada nodo.
+
+## Tests
+En este apartado, hablaremos sobre los distintos tests implementados. El SUT sobre el que se ha trabajado han sido la clase principal de grafos, 'GraphFuncionality.java', y las principales clases que utiliza: 'Graph.java', 'Pathfinder.java', 'In.java'...
+Diferenciaremos dos tipos: tests de** caja negra** y de **caja blanca**.
+### Caja negra
+Se han implementado tests basados en la partición del dominio de la entrada y funcionalidad. El resultado han sido 10 tests totales (con 3 happy paths). A continuación, se detallan cada uno de ellos:
+* 1
+* 2
+* 2
+* 2
+* 2
+### Caja blanca
+
+
