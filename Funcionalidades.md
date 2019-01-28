@@ -220,7 +220,7 @@ En este apartado, hablaremos sobre los distintos tests implementados. El SUT sob
 Diferenciaremos dos tipos: tests de** caja negra** y de **caja blanca**.
 
 ### Caja negra
-Se han implementado tests basados en la partición del dominio de la entrada y funcionalidad. El resultado han sido 10 tests totales (con 3 happy paths). En el fichero 'Alltests.md', situado en el directorio /src/test/.../GraphFuncionalityBlackWhite, se explican cada uno de los tests y los criterios seguidos.
+Se han implementado tests basados en la partición del dominio de la entrada y funcionalidad. El resultado han sido 11 tests totales (con 3 happy paths). En el fichero 'Alltests.md', situado en el directorio /src/test/.../GraphFuncionalityBlackWhite, se explican cada uno de los tests y los criterios seguidos.
 
 ### Caja blanca
 Aquí se han diseñado grafos basados en el código fuente de la clase 'GraphFuncionality.java'. Estos se encuentran en el directorio '/src/test/.../GraphFuncionalityGraphs'. Debido al gran número de grafos que saldría, se ha decidido trabajar solo con esta clase y no las demás clases que utiliza esta.
