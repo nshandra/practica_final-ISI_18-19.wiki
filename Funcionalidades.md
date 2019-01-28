@@ -220,55 +220,8 @@ En este apartado, hablaremos sobre los distintos tests implementados. El SUT sob
 Diferenciaremos dos tipos: tests de** caja negra** y de **caja blanca**.
 
 ### Caja negra
-Se han implementado tests basados en la partición del dominio de la entrada y funcionalidad. El resultado han sido 10 tests totales (con 3 happy paths). A continuación, se detallan cada uno de ellos:
+Se han implementado tests basados en la partición del dominio de la entrada y funcionalidad. El resultado han sido 10 tests totales (con 3 happy paths). En el fichero 'Alltests.md', situado en el directorio /src/test/.../GraphFuncionalityBlackWhite, se explican cada uno de los tests y los criterios seguidos.
 
-* **testForEmptyGraph()**: 
-  * Clases cubiertas: 'Graph.java' e 'In.java'.
-  * Se basa en la premisa de que al invocar al constructor de Graph, se intentará leer de un filename (en 
-    nuestro caso). Si este fichero es inválido (null en este caso), en la clase 'In.java' se elevará la 
-    excepción IllegalArgumentException. Comprobamos así si salta esa excepción. La única caracterización sería 
-    filename válido o no (true o false).
-
-* **testForNoDelimiter()**:
-  * Es muy parecido al anterior, pero teniendo en cuenta ahora el argumento _delimiter_ (fijado a null en este 
-    ejemplo). De nuevo, la única caracterización sería _delimiter_ válido o no (true o false).
- 
-* **testForNoFile()**: 
-  * Clases cubiertas: 'Graph.java' e 'In.java', nuevamente.
-  * Al llamar al constructor de Graph, se intentará leer de un __filename__ (en nuestro caso). Si este fichero 
-    es inválido (no existe), en la clase 'In.java' se elevará la excepción IllegalArgumentException. Comprobamos 
-    así si salta esa excepción. La única caracterización sería filename existente o no (true o false).
-
-* **testForIncompatibleTypes()**: cubre la clase 'PathFinder.java'. Comprobamos si salta la excepción oportuna cuando se llama al constructor de Pathfinder(graph,name), al intentar añadir en el atributo __dist__ (del tipo ST<String, Integer>) el string "" (name). Queda explicado en el propio 'GraphFuncionalityTest.java'. La única caracterización sería __name__ válido o no (true o false).
-
-* **testForSizeZeroGraph()**: 
-  * Clase cubierta: 'GraphFuncionality.java'.
-  * Métodos cubiertos: `doDistance`, `doGraphFilter` o `doRanking`, ya que todos tienen como entrada un 
-    argumento de tipo Graph.
-  * Se basa en la premisa de que un grafo con 0 vértices no es válido (posible __filename__ erróneo). 
-    Utilizaremos un fichero vacío como argumento para el constructor de Graph, y un delimitador correcto. El 
-    grafo creado tendrá 0 vértices, y se elevará la excepción.  La 
-    única caracterización sería __graph__ válido o no (true o false).
-
-* **testForCloseConnection()**: cubre la clase 'GraphFuncionality.java'. Método: nameChecker(Connection conn, String name).
-
-//Test para comprobar que salta la excepcion si no introducimos connection correcto (cerrado)
-    	@Test (expected = IllegalArgumentException.class) 
-    	public void testForCloseConnection()
-    	{
-    		try{
-    			connection.close();
-        	} catch(SQLException e) {
-        		e.printStackTrace();
-       	 	}
-    		GraphFuncionality.nameChecker(connection, "");
-    	} 
-* 8
-* 9
-* 10
 ### Caja blanca
 Aquí se han diseñado grafos basados en el código fuente de la clase 'GraphFuncionality.java'. Estos se encuentran en el directorio '/src/test/.../GraphFuncionalityGraphs'. Debido al gran número de grafos que saldría, se ha decidido trabajar solo con esta clase y no las demás clases que utiliza esta.
-Echando un vistazo a cada grafo, vemos como es posible diseñar más tests, para cubrir más código. Se han implementado varios como ejemplo, y se detallan a continuación:
-* 1
-* 2
-* 3
+Echando un vistazo a cada grafo, vemos como es posible diseñar más tests, para cubrir más código. Se han implementado varios como ejemplo, y se detallan en '/src/test/.../GraphFuncionalityBlackWhite/Alltests.md'.
