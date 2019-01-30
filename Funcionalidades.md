@@ -187,6 +187,7 @@ Creamos para el punto 10 la tabla comments, con ID_Pelicula, ID_Usuario y coment
 ## Grafos (cálculo de distancias, filtrado e información sobre grafos)
 
 Grupo: Jonathan y Pablo
+Funcionalidad explicada: parte de Jonathan (Onac8)
 
 ### Cálculo de la distancia entre dos actores o películas (o actor y película)
 Está basado en la Teoría de Grafos. Sigue el siguiente procedimiento:
