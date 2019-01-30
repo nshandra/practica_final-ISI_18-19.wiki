@@ -19,6 +19,7 @@ Ratings | ratingID, titleID, clientID, score
 Clients | clientID
 Workers | nameID, primaryName, birthYear, deathYear, primaryProfession
 Works_in | nameID, titleID, workAs
+comments | commentId, titleid, clientid, comment
 ***
 #### Diagrama ER:
 ![IMDb.jpeg](https://github.com/nshandra/practica_final-ISI_18-19/blob/master/Database/IMDb.jpeg)
